@@ -10,7 +10,7 @@ source:
   sha256: b68afedce707104980a42ddaad20fb150b5f7c77e81ff1c832aa83a2ffc9e758
 
 build:
-  number: 0
+  number: 1
   skip: win
   script: python -m pip install . -vv --no-deps --no-build-isolation
   python:
